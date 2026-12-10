@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Anti Aging Made Simple – Free Guide</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <main class="wrap" id="v1">
+        <section id="get">
+            <h1>Anti Aging Made Simple</h1>
+            <h2>A free step-by-step guide</h2>
+            <p class="lead">Discover simple, science-informed habits to support healthy ageing, improve skin health, and
+                feel your best at every age.</p>
+            <form id="f" name="lead-capture" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+                <input type="hidden" name="form-name" value="lead-capture">
+                <p hidden>
+                    <label>Don’t fill this out if you're human: <input name="bot-field"></label>
+                </p>
+                <input name="first_name" type="text" pattern="[A-Za-zÀ-ÿ' .\-]{2,40}" maxlength="40"
+                    title="Use letters only (2 to 40 characters)" placeholder="First name" autocomplete="given-name"
+                    aria-label="First name" required>
+                <input name="email" type="email" pattern="[^\s@]+@[^\s@]+\.[A-Za-z]{2,}" maxlength="80"
+                    title="Enter a valid email, like name@example.com" placeholder="Email" autocomplete="email"
+                    aria-label="Email" required>
+                <button class="btn" type="submit">Download the Free Anti Aging Guide</button>
+                <p id="err" role="alert" style="display:none;margin:0;color:#c0392b;font-weight:600"></p>
+            </form>
+            <div class="rate"><span class="stars" aria-hidden="true">★★★★★</span><span>A practical guide to healthy
+                    ageing</span></div>
+            <ul>
+                <li><i>✓</i>Everyday habits that support healthy ageing</li>
+                <li><i>✓</i>Skincare, nutrition and lifestyle essentials</li>
+                <li><i>✓</i>What to avoid and what to do instead</li>
+            </ul>
+        </section>
+        <figure class="doc">
+            <img id="doc" src="assets/images/img%203.jpeg" loading="lazy"
+                alt="The Anti Aging Guide by Dr. Ayyappan Thangavel, Plastic and Cosmetic Surgeon, Lilavati Hospital, GIFT City, Gujarat. Simple tips, better health, graceful ageing.">
+        </figure>
+        <figure class="doc">
+            <img id="mh" src="assets/images/img%204.jpeg" loading="lazy"
+                alt="Dr. Mahima Bhatt, Cosmetologist, Lilavati Hospital, GIFT City, Gujarat. Simple tips, better health, graceful ageing.">
+        </figure>
+        <section class="end"><a class="btn" href="#get" id="top">Download the Free Anti Aging Guide</a></section>
+    </main>
+
+    <main class="ty" id="v2" hidden>
+        <div class="chk" aria-hidden="true">✓</div>
+        <h1 id="h">Thank You!</h1>
+        <h2>Your free guide is ready</h2>
+        <p class="lead" style="margin:0">Thanks for signing up. Tap the button below to get instant access.</p>
+        <a class="btn cta" href="https://drive.google.com/file/d/1b4hZW3US4_MHtoJjJsKszoZJ0otrnV52/view?usp=sharing"
+            target="_blank" rel="noopener">Click here to get access to the Anti Aging Guide</a>
+        <div class="book" id="bk">
+            <img src="assets/images/img%201.jpeg" alt="Dr. Ayyappan Thangavel and Dr. Mahima Bhatt" class="book-img">
+        </div>
+        <div class="docs">
+            <h3>Meet your doctors</h3>
+            <div class="dr">
+                <img class="p" id="p1" src="assets/images/img%205.jpeg" alt="Dr. Ayyappan Thangavel">
+                <div><b>Dr. Ayyappan Thangavel</b><span>Plastic &amp; Cosmetic Surgeon, Lilavati Hospital, GIFT City,
+                        Gujarat</span></div>
+            </div>
+            <div class="dr">
+                <img class="p" id="p2" src="assets/images/img%206.jpeg" alt="Dr. Mahima Bhatt">
+                <div><b>Dr. Mahima Bhatt</b><span>Cosmetologist, Lilavati Hospital, GIFT City, Gujarat</span></div>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
