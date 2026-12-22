@@ -1,6 +1,6 @@
 // SETTINGS
 // Optional: your external email tool's / webhook / Google Apps Script form-post URL
-var FORM_URL = "https://script.google.com/macros/s/AKfycbz3Ot0EP9GGzQM3nK4RjxDj76NCdcVjkP80_5ShNgE7nikhvNqyqkXjXZBYY9ECTXy6eg/exec";
+var FORM_URL = "https://script.google.com/macros/s/AKfycbzRStg37d0tycXjDTDVN4_HOFZvBTjGvQwjzi8Yx-hAuGKB-78yErQLs1zbqeymTpRpxA/exec";
 
 function setView(ty) {
     var v1 = document.getElementById("v1");
